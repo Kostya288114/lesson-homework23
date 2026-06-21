@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework</title>
+  </head>
+  <body>
+    <header>
+
+    </header>
+    <main>
+
+      <script>
+
+      // Задача 1. Дано клас PhoneNumber. Створити функцію перетворення до string, при якому на основі номера виводиться оператор (050….  🡪 MTC, 096… 🡪 Kyivstar, ….)
+
+      //  class PhoneNumber {
+      //       constructor(number) {
+      //          this.number = number
+      //       }
+
+      //       toString() {
+      //         const operators = {
+      //           '050': 'MTC',
+      //           '066': 'MTC',
+      //           '095': 'MTC',
+      //           '099': 'MTC',
+
+      //           '067': 'Kyivstar',
+      //           '068': 'Kyivstar',
+      //           '096': 'Kyivstar',
+      //           '097': 'Kyivstar',
+      //           '098': 'Kyivstar',
+
+      //           '063': 'Lifecell',
+      //           '073': 'Lifecell',
+      //           '093': 'Lifecell'
+      //          }
+
+      //           const match = this.number.match(/^(\d{3})/)
+
+      //           if (match && operators[match[1]]) {
+      //              return `${this.number} → ${operators[match[1]]}`
+      //           }
+      //           return `${this.number} → Невідомий оператор`
+      //       }
+      //   }
+
+      //   const p1 = new PhoneNumber("0501234567")
+      //   const p2 = new PhoneNumber("0969876543")
+      //   const p3 = new PhoneNumber("0935555555")
+      //   const p4 = new PhoneNumber("0911111111")
+
+      //   document.write(String(p1))
+      //   document.write(String(p2)) 
+      //   document.write(String(p3)) 
+      //   document.write(String(p4)) 
+
+      // Задача 2. Дано Shop  -- клас, що містить список товарів (масив об’єктів класу Product (назва, ціна, кількість одиниць). Додати можливість ітератора до класу Shop, щоб при ітеруванні для кожного елемента виводився рядок «товар-загальна вартість»
+
+      // class Product {
+      //     constructor(name, price, count) {
+      //        this.name = name
+      //        this.price = price
+      //        this.count = count
+      //     }
+      // }
+
+      // class Shop {
+      //     constructor(products = []) {
+      //        this.products = products
+      //     }
+
+      //     *[Symbol.iterator]() {
+      //         for (const product of this.products) {
+      //            yield `${product.name} - ${product.price * product.count}`
+      //         }
+      //     }
+      // }
+
+      // const p1 = new Product('Хліб', 25, 4)
+      // const p2 = new Product('Молоко', 40, 3)
+      // const p3 = new Product('Сир', 120, 2)
+
+      // const shop = new Shop([p1, p2, p3])
+
+      // for (const item of shop) {
+      //   document.write(item)
+      // }
+
+      // Задача 3. Створити генератор, який би випадковим чином поступово генерував вказану кількість парних чисел.
+
+      // function* evenNumbersGenerator(count) {
+      //     for (let i = 0; i < count; i++) {
+      //       let num = Math.floor(Math.random() * 50) * 2
+      //       yield num
+      //     }
+      // }
+
+      // const generator = evenNumbersGenerator(5)
+
+      // for (const num of generator) {
+      //   document.write(num)
+      // }
+
+      </script>
+
+    </main>
+    <footer>
+
+    </footer>
+  </body>
+</html>
